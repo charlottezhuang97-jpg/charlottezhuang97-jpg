@@ -9,15 +9,16 @@
 ## 我现在在做什么
 
 - **昇腾开发者学习体验**：从开发者想学的主题或手头遇到的问题出发，设计目标确认、学习路径、课程实践和 AI 学伴之间的衔接，让「下一步学什么」和「怎么验证学会了」更明确。
-- **复杂开发场景的交互设计**：把板卡适配、组件依赖和技术社区协作等任务里的对象、关系和操作流程梳理清楚，再做成可走查的原型。
+- **AI 辅助的 BMC IDE 设计模式**：围绕 BMC 开发任务，探索 AI 在 IDE 的哪些环节介入、如何使用当前开发上下文，以及开发者怎样检查和调整 AI 给出的结果。
 - **AI 辅助设计工作流**：把研究综合、原型评估和工程交接中反复出现的步骤沉淀成模板与 Skills，保留设计判断的证据和复核节点。
 
 ## 代表项目
 
-| 项目 | 我在探索的问题 | 入口 |
+| 项目 | 我在探索的问题 | 状态与入口 |
 | --- | --- | --- |
 | **昇腾开发者智能学习** | 如何从学习目标或实际开发问题出发，串起课程预览、白板与视频学习、代码实践、AI 学伴和能力验证。 | [在线原型](https://charlottezhuang97-jpg.github.io/ascend-learn-explore/index.html) · [设计资产目录](https://charlottezhuang97-jpg.github.io/ascend-learn-explore/catalog.html) · [仓库](https://github.com/charlottezhuang97-jpg/ascend-learn-explore) |
-| **openUBMC CSR 拓扑编辑** | 如何把板卡的 CSR 配置呈现为可编辑的拓扑，并在同一工作流中处理事件、传感器配置和仿真验证。 | [项目仓库](https://github.com/charlottezhuang97-jpg/BMC-explore) |
+| **AI 辅助的 BMC IDE 设计模式** | 结合 BMC 开发场景，梳理 AI 辅助与 IDE 原有操作的衔接，提炼可复用的交互模式。 | 设计探索中 |
+| **BMC SMC 偏移量计算器** | 围绕 SMC 命令字的计算与校验，设计字段输入、位图和计算结果的联动，让开发者能核对各字段对应的位段。 | [查看产品分析](https://github.com/charlottezhuang97-jpg/BMC-explore/blob/main/docs/tool-views-analysis.md#1-smc-偏移量计算器) |
 | **CANN SIG 运营协作** | 如何从诉求方草图梳理角色与协作任务，再形成可评审的交互方案。 | [需求分析与原型](https://charlottezhuang97-jpg.github.io/CANN-/) · [仓库](https://github.com/charlottezhuang97-jpg/CANN-) |
 
 ## 我沉淀的工作流
